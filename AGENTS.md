@@ -31,6 +31,7 @@ There is no `package.json`; scripts use Node built-ins only. Content validation 
 - `content/awesome/<id>/translations.json`, `mirror.json`, `mirror/README.md`, `locales/<locale>.md`: per-collection translation metadata, mirror ledger, published English mirror, reviewed translations
 - `sources/<id>`: pinned upstream sources (nested submodules, registered in `.gitmodules`); never edit
 - `scripts/mirror.mjs`, `scripts/mirror.test.mjs`: mirror tooling and tests; `scripts/mcp-translate.mjs`, `scripts/_mcp/`: translation tooling for the MCP servers collection
+- `translations/`: state of the unattended doc-translation runs (`profile.yaml`, `discover.mjs`, `locales/`), maintained by the `doc-translation` skill. It is not the reviewed collection translations under `content/awesome/`; humans edit only `profile.yaml` and the glossary files there
 
 ## Agent Guidelines
 
