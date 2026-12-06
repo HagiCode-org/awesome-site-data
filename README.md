@@ -8,7 +8,7 @@ This repository is internal data with no end-user application of its own, and it
 
 ## What the data covers
 
-- **Collection registry:** 76 hosted collections under `content/awesome/`, each with its pinned upstream source, license, route and topic.
+- **Collection registry:** 75 hosted collections under `content/awesome/`, listed in `content/awesome/collections.json`, each with its pinned upstream source, license, route and topic.
 - **Topic catalogs:** 48 topic keys with labels in English and the nine other reading languages.
 - **GitHub-only candidates:** 40 qualifying repositories that are listed as GitHub links and have no hosted edition.
 - **Source review:** a record of which upstream sources were reviewed and whether each was imported.
