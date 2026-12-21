@@ -71,7 +71,7 @@ readOnly:
   - README.md
   - AGENTS.md
 forbidden:
-  - repos/hagicode-local-deployment/.generated/environments/dev-a   # the owner's live deployment: no reads, writes, restarts, kills
+  - repos/hagicode-local-deployment/.generated/environments/demo-go   # the owner's live deployment: no reads, writes, restarts, kills
   - npm install / pnpm install / builds / tests / long-running services
   - killing processes by name
   - git push / stash / reset / checkout / new branches / --no-verify
