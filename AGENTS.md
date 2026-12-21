@@ -32,6 +32,7 @@ There is no `package.json`; scripts use Node built-ins only. Content validation 
 - `sources/<id>`: pinned upstream sources (nested submodules, registered in `.gitmodules`); never edit
 - `scripts/mirror.mjs`, `scripts/mirror.test.mjs`: mirror tooling and tests; `scripts/mcp-translate.mjs`, `scripts/_mcp/`: translation tooling for the MCP servers collection
 - `translations/`: state of the unattended doc-translation runs (`profile.yaml`, `discover.mjs`, `locales/`), maintained by the `doc-translation` skill. It is not the reviewed collection translations under `content/awesome/`; humans edit only `profile.yaml` and the glossary files there
+- `.gitea/workflows/sync-main.yml`: NAS job that keeps GitHub's `main` following the NAS `main` (fast-forward only, every 30 minutes and on push to `main`)
 
 ## Agent Guidelines
 
@@ -40,6 +41,7 @@ There is no `package.json`; scripts use Node built-ins only. Content validation 
 - Onboard a source with `git submodule add https://github.com/<owner>/<repo>.git sources/<id>`; do not run `git submodule add` for an existing source (it moves the pin).
 - When a mirror edit removes a passage, remove it from every locale body too, or the content gate fails.
 - Do not add generated pages here. After pushing data to `main`, bump the `data/` pin in `awesome-site`, then run its `content:check`, `check`, `build`, `test`. A data commit reaches the site only through that pin.
+- Commit on `main` and `git push origin main` to the NAS; `.gitea/workflows/sync-main.yml` relays `main` to GitHub. Never push to the GitHub remote directly, and never force-push.
 
 ## References
 
